@@ -1,5 +1,5 @@
 package sealedClasses;
 
 public class Tiger extends SalesManager {
-    //Comment
+    //Comment by Ajinkya
 }
